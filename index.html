@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manajemen Buku</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Manajemen Buku</h1>
+        <p class="subtitle">Sistem Pengelolaan Data Buku Perpustakaan</p>
+
+        <div class="form-container">
+            <h2>Tambah Data Buku</h2>
+
+            <form id="formBuku">
+                <input type="hidden" id="id">
+
+                <label>Judul Buku</label>
+                <input type="text" id="judul" placeholder="Masukkan judul buku" required>
+
+                <label>Penulis</label>
+                <input type="text" id="penulis" placeholder="Masukkan nama penulis" required>
+
+                <label>Penerbit</label>
+                <input type="text" id="penerbit" placeholder="Masukkan penerbit" required>
+
+                <label>Tahun Terbit</label>
+                <input type="number" id="tahun" placeholder="Masukkan tahun terbit" required>
+
+                <label>Kategori</label>
+                <input type="text" id="kategori" placeholder="Masukkan kategori buku" required>
+
+                <button type="submit" id="btnSimpan">Simpan Buku</button>
+            </form>
+        </div>
+
+        <div class="table-container">
+            <h2>Daftar Buku</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>No</th>
+                        <th>Judul</th>
+                        <th>Penulis</th>
+                        <th>Penerbit</th>
+                        <th>Tahun</th>
+                        <th>Kategori</th>
+                        <th>Aksi</th>
+                    </tr>
+                </thead>
+                <tbody id="daftarBuku">
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

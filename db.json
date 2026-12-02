@@ -1,0 +1,44 @@
+{
+  "buku": [
+    {
+      "id": 1,
+      "judul": "Laskar Pelangi",
+      "penulis": "Andrea Hirata",
+      "penerbit": "Bentang Pustaka",
+      "tahun": 2005,
+      "kategori": "Novel"
+    },
+    {
+      "id": 2,
+      "judul": "Bumi",
+      "penulis": "Tere Liye",
+      "penerbit": "Gramedia",
+      "tahun": 2014,
+      "kategori": "Fiksi"
+    },
+    {
+      "id": 3,
+      "judul": "Laut Bercerita",
+      "penulis": "Leila S. Chudori",
+      "penerbit": "KPG",
+      "tahun": 2017,
+      "kategori": "Novel"
+    },
+    {
+      "judul": "asi anak pelangi",
+      "penulis": "tere liye",
+      "penerbit": "Sabak Grip Nusantara",
+      "tahun": 2023,
+      "kategori": "fiksi remaja",
+      "id": 4
+    },
+    {
+      "judul": "Si Anak Pelangi",
+      "penulis": "Tere Liye",
+      "penerbit": "Sabak Grib Nusantar",
+      "tahun": 2021,
+      "kategori": "Novel Fiksi",
+      "id": 5
+    }
+  ]
+}
